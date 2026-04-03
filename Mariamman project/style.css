@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    scroll-behavior: smooth;
+    background: linear-gradient(270deg, #00b4d8, #90e0ef, #caf0f8);
+    background-size: 600% 600%;
+    animation: glitter 10s infinite;
+}
+
+@keyframes glitter {
+    0% {background-position: 0%}
+    50% {background-position: 100%}
+    100% {background-position: 0%}
+}
+
+.menu {
+    position: fixed;
+    top: 10px;
+    left: 15px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background: #0077b6;
+    transition: 0.3s;
+    padding-top: 50px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #023e8a;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img {
+    width: 200px;
+    margin: 10px;
+}
